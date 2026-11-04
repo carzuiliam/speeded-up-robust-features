@@ -11,6 +11,6 @@ public class Main {
                 .setFilterSize(9)
                 .setKeypointThreshold(1000f);
 
-        surfBuilder.generate("integral_test.jpg");
+        surfBuilder.generate("surf_features.jpg");
     }
 }
